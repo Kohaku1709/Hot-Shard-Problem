@@ -128,7 +128,3 @@ Typical outcome:
 - Matplotlib
 
 ---
-
-## Author
-
-Your Name
